@@ -7,10 +7,10 @@ A collection of Codex skills for building game assets in Blender and ZBrush. The
 | Asset | Start with |
 | --- | --- |
 | A character or creature from a reference | [Blender image to 3D](skills/blender-image-to-3d/SKILL.md), [Model characters](skills/model-characters/SKILL.md), or [ZBrush character and creature](skills/scenario-zbrush-character-creature/SKILL.md) |
-| A house or shop from a floor plan | [Build house from plan](skills/build-house-from-plan/SKILL.md) |
 | A modular level or building kit | [Environment artist](skills/environment-artist/SKILL.md) |
 | A car, van, or truck | [Vehicle](skills/vehicle/SKILL.md) |
 | A reference-matched prop | [Reference modeling](skills/reference-modeling/SKILL.md) and [Game asset modeling](skills/game-asset-modeling/SKILL.md) |
+| Component proportions for buildings, household objects, and vehicles | [Capybala object anatomy](skills/capybala-object-anatomy/SKILL.md) |
 | A tree with game-ready foliage | [Low-poly tree generation](skills/lowpoly-tree-generation/SKILL.md) |
 | Painted and physically based surfaces | [UV-guided texturing](skills/uv-guided-texturing/SKILL.md) |
 
@@ -22,4 +22,4 @@ If you already have a customized skill of the same name, compare your local copy
 
 ## Attribution
 
-See [Sources and licenses](SOURCES.md) for the upstream repositories, pinned revisions, and local adaptations. Individual licenses apply to their respective folders. The tree generation kit includes its own noncommercial terms and an exception permitting commercial use of generated outputs.
+See [Licensing](LICENSE.md) and [Sources and licenses](SOURCES.md) for the upstream notices, pinned revisions, and local adaptations. Individual licenses apply to their respective folders. The tree generation kit includes its own noncommercial terms and an exception permitting commercial use of generated outputs.

@@ -22,11 +22,20 @@ the 5.x API, so Blender 4 won't run them.
    Keep the path short: its README warns about long paths. If it lives elsewhere, set `RGBMOCAP` to its folder.
 2. Its command line, as the driver calls it: from its folder, `runtime\python.exe -I -X utf8 -u -B cli_boot.py <command>`
    (the same as its `RGBMoCapCLI.cmd`).
-3. Models: `RGBMoCapCLI.cmd models list --json`, then `RGBMoCapCLI.cmd models download <key>` for each one not ready.
-   - **FlowHMR** downloads directly.
-   - **ExMR** (SMPL-X body with MANO hands) needs the SMPL-X and MANO model files, which only their owners hand out:
-     the user registers at https://smpl-x.is.tue.mpg.de and https://mano.is.tue.mpg.de, accepts their licences and
-     downloads the zips; RGB MoCap's docs say how to import them. Then `RGBMoCapCLI.cmd check --model exmr --json`.
+3. Models: `RGBMoCapCLI.cmd models list --json`, then `RGBMoCapCLI.cmd models download <key>` for each one not ready
+   (or RGB MoCap's Model Manager: Download All, or Manual Download... > Import... for one file). Where it stops for
+   the user, in this order:
+   - **SAM 3D Body** (used by both ExMR and FlowHMR, and by this skill's weapon fit) is a **gated** model on Hugging
+     Face (`facebook/sam-3d-body-dinov3`): the user signs in at huggingface.co, requests access on that page, and
+     once Meta grants it, downloads the files and imports them (`model.ckpt`, `model_config.yaml`,
+     `assets/mhr_model.pt`, each in its Model Manager row).
+   - **FlowHMR** needs the AMASS SMPL-H neutral body: the **Extended SMPL+H** model from the MANO site
+     (https://mano.is.tue.mpg.de, registration). A SMPL-X file can't replace it. Its own checkpoint downloads
+     directly; VGGT-Omega is only for a moving camera.
+   - **ExMR** (SMPL-X body with MANO hands) needs the SMPL-X and MANO files: the user registers at
+     https://smpl-x.is.tue.mpg.de and https://mano.is.tue.mpg.de, accepts their licences, downloads the zips, and
+     imports them. Then `RGBMoCapCLI.cmd check --model exmr --json`.
+   - Every one of these sign-ins and licence acceptances is the user's own: tell them where, and wait.
    - **SAM 3.1** (the person tracker that holds through blur and flips): the user runs `Setup_SAM31.cmd` and accepts
      Meta's licence themselves (never answer that prompt for them), then downloads its model key from `models list`
      (the file is `sam3.1_multiplex_fp16.safetensors`, about 1.75 GB). Its guide: `docs\models\SAM31.md` in RGB MoCap.

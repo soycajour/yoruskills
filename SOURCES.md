@@ -1,6 +1,6 @@
 # Sources and licenses
 
-This collection contains 18 individually packaged skills. Links below identify the upstream revisions used. Each third-party folder includes its license. Local adaptations remain subject to the applicable upstream terms.
+This collection contains 19 individually packaged skills. Links below identify the upstream revisions used. Each third-party folder includes its license. Local adaptations remain subject to the applicable upstream terms.
 
 | Included folders | Pinned upstream source | License and packaging |
 | --- | --- | --- |
@@ -14,5 +14,6 @@ This collection contains 18 individually packaged skills. Links below identify t
 | `reference-modeling`, `game-asset-modeling` | [Colin Urban, claude-modeling-skills](https://github.com/colinurbs/claude-modeling-skills/tree/cbdac4f0d607a36f71642355de2bd2e8278e65e8/skills) | MIT. The review HDR has its own CC0 source notice. The game skill includes Windows support and a restricted local review server. Each folder has an `UPSTREAM.md`. |
 | `lowpoly-tree-generation` | [tsuseki, Agentic VRChat World Development Kit](https://github.com/tsuseki/Agentic-VRChat-World-Development-Kit/tree/94d05add1fdc6866c87a63d9b14a976f10d2ce19/skills/lowpoly-tree-generation) | The kit uses PolyForm Noncommercial 1.0.0 for software and CC BY-NC-SA 4.0 for documentation, with an exception for commercial use of generated outputs. Adaptations include data-only configuration handling and changes to scratch-directory and image-helper behavior. [Terms and output exception](skills/lowpoly-tree-generation/LICENSE.md) · [Adaptation notes](skills/lowpoly-tree-generation/UPSTREAM.md) |
 | `capybala-object-anatomy` | [Capybala, bpy skill anatomy library](https://github.com/capybala18/capybala-bpy-skill/tree/adf82478d3766da94ecdc6c01dabcca82cb4cc4d/assets/anatomy) | MIT. This edition packages the anatomy reference sheets and proportion helper with a Codex entry point. |
+| `video-to-roblox-mocap` | Yoru’s own skill. It bundles [Guilherme Mateus, keyframe-coach](https://github.com/Guilherme-M-Mateus/keyframe-coach/tree/9d21312) in its `keyframe-coach` folder | No third-party license is assigned to Yoru’s own files here. `keyframe-coach/` is MIT, with its notice inside. RGB MoCap (toyxyz) is installed separately and is not bundled; its body models (ExMR, FlowHMR, SMPL, SMPL-X, MANO) are noncommercial. The plain R15 and R6 rigs are built from numbers; the R6 limb sizes are measured off Roblox’s own mannequin. [Third-party notices](skills/video-to-roblox-mocap/THIRD_PARTY.md) |
 
 Modeling and rendering tools run when you invoke them. Some upstream workflows can download assets or dependencies. Check the individual license before reusing any assets you fetch, and use reviewed project scripts when a modeling tool accepts Python input.

@@ -13,6 +13,7 @@ A collection of Codex skills for building game assets in Blender and ZBrush. The
 | Component proportions for buildings, household objects, and vehicles | [Capybala object anatomy](skills/capybala-object-anatomy/SKILL.md) |
 | A tree with game-ready foliage | [Low-poly tree generation](skills/lowpoly-tree-generation/SKILL.md) |
 | Painted and physically based surfaces | [UV-guided texturing](skills/uv-guided-texturing/SKILL.md) |
+| Animation from a video (a clip, a YouTube link or an AI-generated one) on Roblox R15 and R6 or the UE5 mannequin, with held weapons | [Video to Roblox mocap](skills/video-to-roblox-mocap/SKILL.md), which includes keyframe-coach |
 
 ## Installation
 
